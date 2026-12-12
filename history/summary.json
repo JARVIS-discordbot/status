@@ -4,16 +4,16 @@
     "url": "https://dash.jarvisdiscordbot.net",
     "icon": "https://icons.duckduckgo.com/ip3/dash.jarvisdiscordbot.net.ico",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "99.23%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
-    "time": 1033,
-    "timeDay": 713,
-    "timeWeek": 687,
-    "timeMonth": 669,
+    "time": 1032,
+    "timeDay": 568,
+    "timeWeek": 654,
+    "timeMonth": 661,
     "timeYear": 865,
     "dailyMinutesDown": {
       "2025-12-23": 9,
@@ -26,7 +26,8 @@
       "2026-04-17": 42,
       "2026-04-18": 40,
       "2026-05-14": 139,
-      "2026-05-19": 93
+      "2026-05-19": 93,
+      "2026-12-12": 0
     }
   },
   {
@@ -44,7 +45,7 @@
     "timeDay": 540,
     "timeWeek": 488,
     "timeMonth": 781,
-    "timeYear": 1216,
+    "timeYear": 1199,
     "dailyMinutesDown": {
       "2026-01-06": 941,
       "2026-01-05": 1440,
@@ -78,7 +79,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/jarvisdiscordbot.net.ico",
     "slug": "bot-landing-page",
     "status": "up",
-    "uptime": "99.39%",
+    "uptime": "99.40%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -87,7 +88,7 @@
     "timeDay": 535,
     "timeWeek": 435,
     "timeMonth": 477,
-    "timeYear": 698,
+    "timeYear": 699,
     "dailyMinutesDown": {
       "2026-01-08": 26,
       "2026-03-21": 25,
@@ -112,7 +113,7 @@
     "timeDay": 725,
     "timeWeek": 512,
     "timeMonth": 825,
-    "timeYear": 625,
+    "timeYear": 626,
     "dailyMinutesDown": {
       "2025-12-13": 8,
       "2025-12-19": 32,
@@ -193,7 +194,7 @@
     "timeDay": 656,
     "timeWeek": 529,
     "timeMonth": 595,
-    "timeYear": 809,
+    "timeYear": 810,
     "dailyMinutesDown": {
       "2025-12-20": 8,
       "2026-01-08": 26,
@@ -220,7 +221,7 @@
     "timeDay": 495,
     "timeWeek": 739,
     "timeMonth": 915,
-    "timeYear": 871,
+    "timeYear": 873,
     "dailyMinutesDown": {
       "2026-01-08": 26,
       "2026-02-28": 57,
